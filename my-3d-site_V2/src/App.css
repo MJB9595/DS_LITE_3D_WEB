@@ -1,0 +1,153 @@
+/* =====================================================
+   App.css — Nintendo History Scroll Showcase
+   ===================================================== */
+
+/* ── 리셋 ─────────────────────────────────────────── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  background-color: #050510;
+}
+
+/* ── 캔버스 래퍼 ──────────────────────────────────── */
+.canvas-container {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* ── 스크롤 영역 ──────────────────────────────────── */
+.scroll-wrapper {
+  width: 100vw;
+}
+
+/* ── 각 콘솔 페이지 (100vh 단위) ─────────────────── */
+.console-page {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  pointer-events: none;       /* 3D 인터랙션 방해 안 함 */
+  user-select: none;
+}
+
+/* 텍스트 위치 — consoles.js textSide 값에 대응 */
+.side-left {
+  justify-content: flex-start;
+  padding-left: 8vw;
+}
+
+.side-right {
+  justify-content: flex-end;
+  padding-right: 8vw;
+}
+
+.side-center {
+  justify-content: center;
+}
+
+/* ── 텍스트 블록 ──────────────────────────────────── */
+.text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 36vw;
+
+  /* 나중에 CSS 애니메이션 추가 여지 */
+  /* animation: fadeSlideIn 0.6s ease forwards; */
+}
+
+.side-right .text-block {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.side-left .text-block {
+  text-align: left;
+  align-items: flex-start;
+}
+
+.side-center .text-block {
+  text-align: center;
+  align-items: center;
+}
+
+/* ── 순번 ─────────────────────────────────────────── */
+.era-index {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+}
+
+/* ── 연도 ─────────────────────────────────────────── */
+.era-year {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.55);
+  letter-spacing: 0.25em;
+}
+
+/* ── 콘솔 이름 ────────────────────────────────────── */
+.console-name {
+  font-family: 'Arial Black', 'Arial Bold', Gadget, sans-serif;
+  font-size: clamp(1.8rem, 3.8vw, 5rem);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.08;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-shadow:
+    0 0 40px rgba(255, 255, 255, 0.25),
+    0 2px 12px rgba(0, 0, 0, 0.6);
+
+  /* 애니메이션 추가 여지 */
+  /* transition: opacity 0.4s ease; */
+}
+
+/* ── 플레이스홀더 라벨 ────────────────────────────── */
+.console-label {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.3);
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+}
+
+/* ── 구분선 ───────────────────────────────────────── */
+.divider {
+  width: 40px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.25);
+  margin-top: 0.4rem;
+}
+
+.side-right .divider {
+  align-self: flex-end;
+}
+
+.side-center .divider {
+  align-self: center;
+}
+
+/* =====================================================
+   💡 애니메이션 추가 예시 (필요 시 주석 해제)
+   =====================================================
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+   ===================================================== */
