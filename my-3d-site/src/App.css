@@ -1,0 +1,65 @@
+/* App.css */
+
+/* 전체 화면 설정 */
+.canvas-container {
+  width: 100vw;
+  height: 100vh;
+  background-color: #0a0a0a;
+}
+
+/* 스크롤 영역 전체 */
+.scroll-container {
+  width: 100vw;
+}
+
+/* 각 페이지 기본 설정 (화면 1개 높이) */
+.page {
+  height: 100vh;
+  display: flex;
+}
+
+/* 공통 글꼴 스타일 */
+.title-text {
+  color: white;
+  font-weight: bold;
+  margin: 0;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); /* 글자가 모델 위에 있어도 잘 보이게 그림자 추가 */
+}
+
+/* -------------------------------------
+   페이지별 디테일 위치 조정
+-------------------------------------- */
+
+/* 첫 번째 페이지 (왼쪽 중앙) */
+.page-1 {
+  align-items: center;
+  padding-left: 10vw;
+}
+.page-1 .title-text {
+  font-size: 5vw;
+}
+
+/* 두 번째 페이지 (오른쪽 중앙 -> 살짝 위로) */
+.page-2 {
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 10vw;
+}
+.page-2 .title-text {
+  font-size: 5vw;
+  text-align: right;
+  line-height: 1.5;
+  padding-bottom: 12vh;
+  padding-right: 10vh;
+}
+
+/* 세 번째 페이지 (하단 중앙 -> 살짝 위로) */
+.page-3 {
+  justify-content: center;
+  align-items: flex-end;
+}
+.page-3 .title-text {
+  font-size: 4vw;
+  text-align: center;
+  padding-bottom: 10vh;
+}
